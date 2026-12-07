@@ -1,5 +1,5 @@
 var movieData = {
   "d": "https://geffe448mik.com",
   "r": "https://www.5movierulz.diamonds/",
-  "t": "2026-12-06T23:56:25.035Z"
+  "t": "2026-12-07T06:53:38.862Z"
 };
