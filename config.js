@@ -1,5 +1,5 @@
 var movieData = {
   "d": "https://quske451vub.com",
-  "r": "https://www.5movierulz.hospital/",
-  "t": "2026-12-09T09:48:05.720Z"
+  "r": "https://www.5movierulz.training/",
+  "t": "2026-12-10T02:26:44.467Z"
 };
